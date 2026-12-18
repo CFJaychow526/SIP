@@ -1,2 +1,2 @@
 # SIP
-some IP rules
+some rules
